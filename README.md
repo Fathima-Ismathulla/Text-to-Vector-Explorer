@@ -4,6 +4,7 @@ representing text as numerical vectors.
 Requirements
 
 Create at least 20 words/sentences belonging to different categories:
+
 Technology
 Food
 Animals
