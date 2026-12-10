@@ -5,11 +5,11 @@ Requirements
 
 Create at least 20 words/sentences belonging to different categories:
 
-Technology
-Food
-Animals
-Sports
-Vehicles
+Technology,
+Food,
+Animals,
+Sports,
+Vehicles.
 
 For the first version, manually create simple vectors:
 
